@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-primary: #0F62FE;
+  --color-bgcolor: #F2F4F8;
+  --font-sans: "Inter", system-ui, Arial, sans-serif;
+  --animate-scroll: scroll 15s linear infinite;
+
+  @keyframes scroll {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+}
+.btn-primary-custom {
+  @apply bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-indigo-700 transition-all duration-200 hover:shadow-lg hover:shadow-indigo-200 hover:-translate-y-0.5;
+}
+ .section-container{
+    @apply max-w-screen-2xl container mx-auto py-20 px-5
+  }
+
+  .btn-outline-custom {
+  @apply border-2 border-indigo-600 text-indigo-600 px-6 py-3 rounded-xl font-semibold hover:bg-indigo-600 hover:text-white transition-all duration-200;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
